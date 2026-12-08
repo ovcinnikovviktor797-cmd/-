@@ -1,6 +1,8 @@
 // Vita <-> этот сервер <-> Firebase Realtime Database. Нужен Node.js 18+
 const http = require('http');
-
+const DB = 'https://vitacord-1430b-default-rtdb.firebaseio.com';
+const SECRET = 'Yspft5WsEvyWz7TSuCxvaWbJUUQrqy5Pr98h2cGP';
+const KEY = '1f83a083d743c6e299d11d479408fae9';
 const DB = process.env.FIREBASE_URL;        // https://xxx.firebaseio.com (без / в конце)
 const SECRET = process.env.FIREBASE_SECRET; // секрет базы
 const KEY = process.env.APP_KEY;            // любой пароль, его же шлёт Vita
