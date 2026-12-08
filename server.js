@@ -5,9 +5,10 @@ const DB = process.env.FIREBASE_URL;        // https://xxx.firebaseio.com (бе�
 const SECRET = process.env.FIREBASE_SECRET; // секрет базы
 const KEY = process.env.APP_KEY;            // любой пароль, его же шлёт Vita
 const PORT = process.env.PORT || 8080;
-
 if (!DB || !SECRET || !KEY) {
-  console.error('Задай FIREBASE_URL, FIREBASE_SECRET и APP_KEY');
+  console.error('FIREBASE_URL:', DB ? 'есть' : 'НЕТ');
+  console.error('FIREBASE_SECRET:', SECRET ? 'есть' : 'НЕТ');
+  console.error('APP_KEY:', KEY ? 'есть' : 'НЕТ');
   process.exit(1);
 }
 
